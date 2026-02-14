@@ -1,0 +1,108 @@
+:root {
+    --bg-primary: #0a0a0a;
+    --bg-secondary: #1a1a1a;
+    --text-primary: #ffffff;
+    --text-secondary: #a0a0a0;
+    --accent: #f59e0b;
+    --border: rgba(255, 255, 255, 0.1);
+}
+
+[data-theme="light"] {
+    --bg-primary: #ffffff;
+    --bg-secondary: #f5f5f5;
+    --text-primary: #0a0a0a;
+    --text-secondary: #666666;
+    --accent: #f59e0b;
+    --border: rgba(0, 0, 0, 0.1);
+}
+
+body {
+    background: var(--bg-primary) !important;
+    color: var(--text-primary) !important;
+    transition: background 0.3s, color 0.3s;
+}
+
+.theme-toggle {
+    position: fixed;
+    top: 20px;
+    right: 80px;
+    z-index: 1001;
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    border-radius: 50px;
+    padding: 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    transition: all 0.3s;
+}
+
+.theme-toggle:hover {
+    transform: scale(1.05);
+    border-color: var(--accent);
+}
+
+.theme-icon {
+    width: 24px;
+    height: 24px;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-primary);
+}
+
+header, nav, .hero, .services, .stats, .camera-section, footer,
+.portfolio-grid, .about-content, .team-grid, .blog-grid, .contact-form,
+.navbar, .portfolio-hero, .portfolio-filters, .portfolio-main,
+.about-preview, .services-preview, .camera-recommendation {
+    background: var(--bg-primary) !important;
+    color: var(--text-primary) !important;
+}
+
+.service-card, .stat-card, .camera-card, .portfolio-item, 
+.team-member, .blog-card, .contact-info, .filter-btn,
+.portfolio-item .portfolio-info, .about-text p {
+    background: var(--bg-secondary) !important;
+    border: 1px solid var(--border) !important;
+    color: var(--text-primary) !important;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--text-primary) !important;
+}
+
+p, span, a, .nav-link, .stat-label, .service-card p {
+    color: var(--text-secondary) !important;
+}
+
+a:hover, .nav-link:hover {
+    color: var(--accent) !important;
+}
+
+input, textarea, select, .contact-method {
+    background: var(--bg-secondary) !important;
+    color: var(--text-primary) !important;
+    border: 1px solid var(--border) !important;
+}
+
+.hero-background, .portfolio-hero-background {
+    background: var(--bg-primary) !important;
+}
+
+.hero-overlay, .portfolio-hero-overlay {
+    background: rgba(255, 255, 255, 0) !important;
+}
+
+[data-theme="light"] .hero-overlay,
+[data-theme="light"] .portfolio-hero-overlay {
+    background: rgba(255, 255, 255, 0) !important;
+}
+
+@media (max-width: 768px) {
+    .theme-toggle {
+        top: 15px;
+        right: 60px;
+    }
+}
